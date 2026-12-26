@@ -1,0 +1,26 @@
+---
+id: wiki-salt
+name: Wiki-LLM Salt
+description: Generate stats diagram from wiki content using PlantUML
+version: 1.0.0
+author: Wiki-LLM
+---
+
+# wiki-salt skill
+#
+# Purpose: Generate stats diagram from wiki content
+#
+# Workflow:
+# 1. Analyze all wiki pages for statistics
+# 2. Count concepts, topics, source summaries
+# 3. Analyze concept relationships
+# 4. Generate PlantUML diagram showing wiki structure
+# 5. Save diagram to outputs/
+#
+# Output:
+#   - PlantUML diagram in outputs/salt-diagram.puml
+#   - Rendered diagram (if available)
+#
+# Usage:
+#   make salt              # via Makefile
+#   opencode skill wiki-salt  # directly

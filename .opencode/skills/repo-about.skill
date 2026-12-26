@@ -1,0 +1,21 @@
+---
+id: repo-about
+name: Wiki-LLM Repo About
+description: Regenerate About.md with repository summary
+version: 1.0.0
+author: Wiki-LLM
+---
+
+# repo-about skill
+#
+# Purpose: Regenerate About.md
+#
+# Workflow:
+# 1. Summarize repository structure and contents
+# 2. Count concepts, topics, source summaries
+# 3. Analyze wiki health metrics
+# 4. Write About.md with current repository state
+#
+# Usage:
+#   make about             # via Makefile
+#   opencode skill repo-about  # directly

@@ -1,0 +1,50 @@
+---
+id: wiki-ingest
+name: Wiki-LLM Ingest
+description: Ingest new documents from raw/ into the wiki
+version: 1.0.0
+author: Wiki-LLM
+---
+
+# wiki-ingest skill
+#
+# Purpose: Ingest new documents from raw/ into the wiki
+#
+# Workflow:
+# 1. Read source document(s) from $(DATA)/
+# 2. Summarize key takeaways
+# 3. Create $(WIKI)/sources/[source-name].md summary
+# 4. Create/update concept/entity pages as needed
+# 5. Update $(WIKI)/index.md with new entries
+# 6. Append to $(WIKI)/log.md with operation record
+#
+# File naming convention:
+#   - Kebab-case filenames (e.g., "quantum-computing.md")
+#   - YAML frontmatter with: title, type, sources, related, created, updated, confidence
+#   - Sources: array of paths to raw/ files
+#   - Related: array of [[wikilinks]] to other wiki pages
+#
+# Article template:
+#   ```
+#   ---
+#   title: Page Title
+#   type: concept | entity | source-summary | comparison
+#   sources:
+#     - raw/papers/filename.pdf
+#   related:
+#     - "[[related-concept]]"
+#   created: YYYY-MM-DD
+#   updated: YYYY-MM-DD
+#   confidence: high | medium | low
+#   ---
+#   # Summary (2-3 sentences)
+#   ...
+#   ## Executive Summary
+#   ...
+#   ## Sources
+#   - [[sources/source-name]]
+#   ```
+#
+# Usage:
+#   make ingest            # via Makefile
+#   opencode skill wiki-ingest  # directly

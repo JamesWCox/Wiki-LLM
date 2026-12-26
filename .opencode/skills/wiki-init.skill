@@ -1,0 +1,23 @@
+---
+id: wiki-init
+name: Wiki-LLM Init
+description: Initialize the wiki structure with directories, index.md, and log.md
+version: 1.0.0
+author: Wiki-LLM
+---
+
+# wiki-init skill
+#
+# Purpose: Create the wiki directory structure and scaffold files
+#
+# Workflow:
+# 1. Create Wiki/ (if not exists)
+# 2. Create Wiki/concepts/
+# 3. Create Wiki/topics/
+# 4. Create Wiki/sources/
+# 5. Create Wiki/index.md with YAML frontmatter
+# 6. Create Wiki/log.md with operation log header
+#
+# Usage:
+#   make init          # via Makefile
+#   opencode skill wiki-init  # directly

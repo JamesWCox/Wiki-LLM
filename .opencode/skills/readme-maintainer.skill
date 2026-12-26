@@ -1,0 +1,22 @@
+---
+id: readme-maintainer
+name: Wiki-LLM Readme Maintainer
+description: Maintain README.md with current repository state
+version: 1.0.0
+author: Wiki-LLM
+---
+
+# readme-maintainer skill
+#
+# Purpose: Maintain README.md
+#
+# Workflow:
+# 1. Analyze current repository state
+# 2. Update README.md with current wiki stats
+# 3. Include setup instructions
+# 4. Include usage examples
+# 5. Include contributing guidelines
+#
+# Usage:
+#   make readme            # via Makefile
+#   opencode skill readme-maintainer  # directly

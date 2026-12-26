@@ -1,0 +1,33 @@
+---
+id: wiki-query
+name: Wiki-LLM Query
+description: Synthesize answers from the wiki using indexed concepts and topics
+version: 1.0.0
+author: Wiki-LLM
+---
+
+# wiki-query skill
+#
+# Purpose: Synthesize answers from the wiki
+#
+# Workflow:
+# 1. Read $(WIKI)/index.md → identify relevant pages
+# 2. Read those pages → synthesize answer
+# 3. Cite sources using [[wikilinks]]
+# 4. If answer is novel/valuable → offer to save as new wiki page
+#
+# Query process:
+#   a. Parse query into key concepts
+#   b. Search index.md for matching concepts/topics
+#   c. Read relevant wiki pages
+#   d. Synthesize answer with proper citations
+#   e. Optionally save novel insights as new wiki pages
+#
+# Output format:
+#   - Answer with [[wikilinks]] to sources
+#   - Cite raw/ source documents
+#   - Suggest new wiki pages if insights are novel
+#
+# Usage:
+#   make query             # via Makefile
+#   opencode skill wiki-query  # directly

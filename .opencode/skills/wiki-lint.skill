@@ -1,0 +1,35 @@
+---
+id: wiki-lint
+name: Wiki-LLM Lint
+description: Maintain wiki health by scanning for contradictions, orphans, and stale claims
+version: 1.0.0
+author: Wiki-LLM
+---
+
+# wiki-lint skill
+#
+# Purpose: Maintain wiki health
+#
+# Workflow:
+# 1. Scan all wiki pages for contradictions
+# 2. Identify orphan pages (no incoming links)
+# 3. Flag missing concepts referenced but not created
+# 4. Find stale claims superseded by newer sources
+# 5. Save report to outputs/lint-YYYY-MM-DD.md
+# 6. Update outputs/health-check.md
+#
+# Checks performed:
+#   - Contradiction detection: conflicting statements across pages
+#   - Orphan detection: pages with no incoming [[wikilinks]]
+#   - Missing concept detection: referenced concepts not yet created
+#   - Stale claim detection: claims outdated by newer sources
+#   - Link syntax validation: proper [[wikilink]] formatting
+#   - Frontmatter validation: required fields present
+#
+# Output:
+#   - Detailed report in outputs/lint-YYYY-MM-DD.md
+#   - Updated health check in outputs/health-check.md
+#
+# Usage:
+#   make lint              # via Makefile
+#   opencode skill wiki-lint  # directly
